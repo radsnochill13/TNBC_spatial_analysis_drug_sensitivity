@@ -3,8 +3,6 @@ Analysis of TNBC spatial data and Beyondcell drug score to evaluate if hypoxic n
 [README.md](https://github.com/user-attachments/files/35765081/README.md)
 # Hypoxic Niches and Predicted Chemotherapy Sensitivity in Triple-Negative Breast Cancer
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/YOUR-REPO/blob/main/Python_project_clean.ipynb) <!-- Replace YOUR-USERNAME/YOUR-REPO in the badge link with your own GitHub username and repository name. -->
-
 A Python notebook that analyses 10x Visium spatial transcriptomics data from 43 sections of 22 primary triple-negative breast cancer (TNBC) tumours. It asks whether hypoxic niches show lower predicted sensitivity to chemotherapy signatures than the rest of the tissue, and whether any such shift is drug-specific.
 
 ## Background and question
