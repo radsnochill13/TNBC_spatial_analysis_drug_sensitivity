@@ -1,0 +1,11 @@
+# Python dependencies for Python_project_clean.ipynb
+# The notebook targets Google Colab (Python 3.13). The rpy2 step (sign benchmark in Step 4)
+# also needs R, which is preinstalled on Colab. Versions are not pinned except pandas, which must be >=2.3.
+scanpy
+anndata
+pandas>=2.3
+numpy
+scipy
+matplotlib
+remotezip
+rpy2
